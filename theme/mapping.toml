@@ -1,0 +1,1009 @@
+[[pack.res]]
+key = "app.filemanager.apk"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/apk.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.bottom_bar"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/bottom_bar.9.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.bottom_bar_shadow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/bottom_bar_shadow.9.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.checkbox_checked"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/checkbox_checked.webp"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.checkbox_checked_all"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/checkbox_checked_all.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.checkbox_selected"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/checkbox_selected.webp"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.checkbox_unchecked"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/checkbox_unchecked.webp"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.checkbox_unchecked_all"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/checkbox_unchecked_all.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.checkbox_unselected"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/checkbox_unselected.webp"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.doc"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/doc.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.docm"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/docm.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.document_default"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/document_default.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.docx"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/docx.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.dot"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/dot.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.dotm"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/dotm.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.dotx"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/dotx.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.drop_down_arrow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/drop_down_arrow.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.drop_down_arrow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/drop_down_arrow_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.edit_divider"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/edit_divider.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_all"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_all.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_compress"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_compress.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_document"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_document.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_download"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_download.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_download_folder"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_download_folder.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_file"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_file.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_image"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_image.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_install"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_install.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_music"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_music.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_network_share"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_network_share.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_other"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_other.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_recent"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_recent.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.emptyview_video"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/emptyview_video.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.file_type_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/file_type_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.fodp"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/fodp.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.fods"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/fods.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.fodt"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/fodt.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.html"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/html.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_copy"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_copy.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_copy"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_copy_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_copy"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_copy_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_delete"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_delete.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_delete"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_delete_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_delete"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_delete_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_detail"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_detail.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_detail"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_detail_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_detail"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_detail_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_more"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_more.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_more"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_more_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_more"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_more_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_move"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_move.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_move"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_move_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_move"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_move_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_new"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_new.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_new"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_new_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_new"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_new_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_share"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_share.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_share"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_share_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.ic_file_share"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_file_share_disable.png"
+qualifiers = "w1296"
+state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.ic_folder_common"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_folder_common.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ic_folder_common"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ic_folder_common_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_otg"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_otg.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_otg"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_otg_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_phone"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_phone.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_phone"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_phone_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_sdcard"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_sdcard.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_sdcard"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_sdcard_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_compress"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_compress.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_compress"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_compress_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_document"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_document.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_document"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_document_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_download"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_download.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_download"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_download_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_image"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_image.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_image"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_image_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_install"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_install.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_install"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_install_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_mail"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_mail.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_mail"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_mail_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_music"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_music.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_music"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_music_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_recent"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_recent.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_recent"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_recent_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_video"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_video.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.icon_type_video"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/icon_type_video_down.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.image_document_list_base_map"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/image_document_list_base_map.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.image_document_list_decorate_horn"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/image_document_list_decorate_horn.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.item_arrow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/item_arrow.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.item_arrow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/item_arrow_highlight.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.key"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/key.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.listview_bottom_shadow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/listview_bottom_shadow.9.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_copy"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_copy.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_delete"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_delete.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_folder_info"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_folder_info.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_move"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_move.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_rename"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_rename.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_share"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_share.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.menu_zip_unzip"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/menu_zip_unzip.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.mht"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/mht.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.odp"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/odp.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ods"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ods.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.odt"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/odt.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.pages"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/pages.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.pdf"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/pdf.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.pot"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/pot.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.potx"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/potx.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.ppt"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/ppt.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.pptm"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/pptm.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.pptx"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/pptx.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.rar"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/rar.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.search_bar_left_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/search_bar_left_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.search_bar_shadow"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/search_bar_shadow.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.search_field"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/search_field.9.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sevenz"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sevenz.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sort_menu_creat_time_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sort_menu_creat_time_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sort_menu_list_selected"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sort_menu_list_selected.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sort_menu_name_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sort_menu_name_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sort_menu_size_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sort_menu_size_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sort_menu_type_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sort_menu_type_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sorting_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sorting_icon.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.sorting_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/sorting_icon_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_cancel"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_cancel.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_cancel"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_cancel_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_edit"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_edit.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_edit"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_edit_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.tablet_emptyview_trash"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/tablet_emptyview_trash.webp"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.txt"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/txt.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.video"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/video.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.xls"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/xls.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.xlsx"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/xlsx.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.xlt"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/xlt.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.xltx"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/xltx.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.zip"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/zip.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.value]]
+key = "app.filemanager.storage"
+literal = "#66000000"
+
+[[pack.value]]
+key = "app.filemanager.section"
+literal = "#FFF5F5F5"
+
+[[pack.value]]
+key = "app.filemanager.label"
+literal = "#CC000000"
+
+[[pack.value]]
+key = "app.filemanager.mark_0"
+literal = "#FFA4A4A4"
+
+[[pack.value]]
+key = "app.filemanager.mark_1"
+literal = "#FF76BE45"
+
+[[pack.value]]
+key = "app.filemanager.mark_2"
+literal = "#FFFF9F2B"
+
+[[pack.value]]
+key = "app.filemanager.mark_3"
+literal = "#FFF15244"
+
+[[pack.value]]
+key = "app.filemanager.mark_4"
+literal = "#FF4399FB"
+
+[[pack.value]]
+key = "app.filemanager.mark_5"
+literal = "#FF986BDC"
+
+[[pack.value]]
+key = "app.filemanager.mark_6"
+literal = "#FFDF68A7"
+
+[[pack.value]]
+key = "app.filemanager.mark_7"
+literal = "#FF41B7C7"
+
+[[pack.res]]
+key = "app.filemanager.selected"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/selected.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.check_box_off"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/check_box_off.webp"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.crumb_left"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/crumb_left.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_hignlight_multi_select"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_hignlight_multi_select.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_hignlight_multi_select"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_hignlight_multi_select_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.title_drop_icon"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/title_drop_icon.png"
+qualifiers = "w1296"
+state = "normal"

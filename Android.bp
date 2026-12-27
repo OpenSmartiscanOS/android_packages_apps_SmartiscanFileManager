@@ -1,0 +1,52 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanFileManager",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    min_sdk_version: "36",
+    libs: ["org.smartiscan.ui.stubs", "org.smartiscan.sdk.stubs"],
+    uses_libs: ["org.smartiscan.ui", "org.smartiscan.sdk"],
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    jni_libs: ["libsmartiscan_archive"],
+    use_embedded_native_libs: true,
+    jni_uses_platform_apis: true,
+    optimize: { enabled: false },
+}
+
+cc_library_static {
+    name: "libsmartiscan_seven",
+    host_supported: true,
+    srcs: ["native/seven.c"],
+    static_libs: ["liblzma"],
+    system_ext_specific: true,
+    stl: "none",
+}
+
+rust_defaults {
+    name: "smartiscan_archive_defaults",
+    crate_name: "smartiscan_archive",
+    edition: "2021",
+    srcs: ["native/archive.rs"],
+    rustlibs: ["libjni", "libzip", "libtar", "libflate2"],
+    static_libs: ["libsmartiscan_seven", "liblzma"],
+    prefer_rlib: true,
+    lints: "vendor",
+    clippy_lints: "vendor",
+}
+
+rust_ffi_shared {
+    name: "libsmartiscan_archive",
+    defaults: ["smartiscan_archive_defaults"],
+    system_ext_specific: true,
+}
+
+rust_test_host {
+    name: "smartiscan_archive_test",
+    defaults: ["smartiscan_archive_defaults"],
+}

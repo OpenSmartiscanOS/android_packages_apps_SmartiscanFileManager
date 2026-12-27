@@ -1,0 +1,1032 @@
+[[key]]
+key = "app.filemanager.apk"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/apk"
+
+[[key]]
+key = "app.filemanager.bottom_bar"
+type = "ninepatch"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/bottom_bar"
+
+[[key]]
+key = "app.filemanager.bottom_bar_shadow"
+type = "ninepatch"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/bottom_bar_shadow"
+
+[[key]]
+key = "app.filemanager.checkbox_checked"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/checkbox_checked"
+
+[[key]]
+key = "app.filemanager.checkbox_checked_all"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/checkbox_checked_all"
+
+[[key]]
+key = "app.filemanager.checkbox_selected"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/checkbox_selected"
+
+[[key]]
+key = "app.filemanager.checkbox_unchecked"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/checkbox_unchecked"
+
+[[key]]
+key = "app.filemanager.checkbox_unchecked_all"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/checkbox_unchecked_all"
+
+[[key]]
+key = "app.filemanager.checkbox_unselected"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/checkbox_unselected"
+
+[[key]]
+key = "app.filemanager.doc"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/doc"
+
+[[key]]
+key = "app.filemanager.docm"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/docm"
+
+[[key]]
+key = "app.filemanager.document_default"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/document_default"
+
+[[key]]
+key = "app.filemanager.docx"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/docx"
+
+[[key]]
+key = "app.filemanager.dot"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/dot"
+
+[[key]]
+key = "app.filemanager.dotm"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/dotm"
+
+[[key]]
+key = "app.filemanager.dotx"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/dotx"
+
+[[key]]
+key = "app.filemanager.drop_down_arrow"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/drop_down_arrow"
+
+[[key]]
+key = "app.filemanager.edit_divider"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/edit_divider"
+
+[[key]]
+key = "app.filemanager.emptyview_all"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_all"
+
+[[key]]
+key = "app.filemanager.emptyview_compress"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_compress"
+
+[[key]]
+key = "app.filemanager.emptyview_document"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_document"
+
+[[key]]
+key = "app.filemanager.emptyview_download"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_download"
+
+[[key]]
+key = "app.filemanager.emptyview_download_folder"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_download_folder"
+
+[[key]]
+key = "app.filemanager.emptyview_file"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_file"
+
+[[key]]
+key = "app.filemanager.emptyview_image"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_image"
+
+[[key]]
+key = "app.filemanager.emptyview_install"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_install"
+
+[[key]]
+key = "app.filemanager.emptyview_music"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_music"
+
+[[key]]
+key = "app.filemanager.emptyview_network_share"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_network_share"
+
+[[key]]
+key = "app.filemanager.emptyview_other"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_other"
+
+[[key]]
+key = "app.filemanager.emptyview_recent"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_recent"
+
+[[key]]
+key = "app.filemanager.emptyview_video"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/emptyview_video"
+
+[[key]]
+key = "app.filemanager.file_type_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/file_type_icon"
+
+[[key]]
+key = "app.filemanager.fodp"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/fodp"
+
+[[key]]
+key = "app.filemanager.fods"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/fods"
+
+[[key]]
+key = "app.filemanager.fodt"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/fodt"
+
+[[key]]
+key = "app.filemanager.html"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/html"
+
+[[key]]
+key = "app.filemanager.ic_file_copy"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_copy"
+
+[[key]]
+key = "app.filemanager.ic_file_delete"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_delete"
+
+[[key]]
+key = "app.filemanager.ic_file_detail"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_detail"
+
+[[key]]
+key = "app.filemanager.ic_file_more"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_more"
+
+[[key]]
+key = "app.filemanager.ic_file_move"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_move"
+
+[[key]]
+key = "app.filemanager.ic_file_new"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_new"
+
+[[key]]
+key = "app.filemanager.ic_file_share"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_file_share"
+
+[[key]]
+key = "app.filemanager.ic_folder_common"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ic_folder_common"
+
+[[key]]
+key = "app.filemanager.icon_otg"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_otg"
+
+[[key]]
+key = "app.filemanager.icon_phone"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_phone"
+
+[[key]]
+key = "app.filemanager.icon_sdcard"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_sdcard"
+
+[[key]]
+key = "app.filemanager.icon_type_compress"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_compress"
+
+[[key]]
+key = "app.filemanager.icon_type_document"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_document"
+
+[[key]]
+key = "app.filemanager.icon_type_download"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_download"
+
+[[key]]
+key = "app.filemanager.icon_type_image"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_image"
+
+[[key]]
+key = "app.filemanager.icon_type_install"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_install"
+
+[[key]]
+key = "app.filemanager.icon_type_mail"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_mail"
+
+[[key]]
+key = "app.filemanager.icon_type_music"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_music"
+
+[[key]]
+key = "app.filemanager.icon_type_recent"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_recent"
+
+[[key]]
+key = "app.filemanager.icon_type_video"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/icon_type_video"
+
+[[key]]
+key = "app.filemanager.image_document_list_base_map"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/image_document_list_base_map"
+
+[[key]]
+key = "app.filemanager.image_document_list_decorate_horn"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/image_document_list_decorate_horn"
+
+[[key]]
+key = "app.filemanager.item_arrow"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/item_arrow"
+
+[[key]]
+key = "app.filemanager.key"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/key"
+
+[[key]]
+key = "app.filemanager.listview_bottom_shadow"
+type = "ninepatch"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/listview_bottom_shadow"
+
+[[key]]
+key = "app.filemanager.menu_copy"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_copy"
+
+[[key]]
+key = "app.filemanager.menu_delete"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_delete"
+
+[[key]]
+key = "app.filemanager.menu_folder_info"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_folder_info"
+
+[[key]]
+key = "app.filemanager.menu_move"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_move"
+
+[[key]]
+key = "app.filemanager.menu_rename"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_rename"
+
+[[key]]
+key = "app.filemanager.menu_share"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_share"
+
+[[key]]
+key = "app.filemanager.menu_zip_unzip"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/menu_zip_unzip"
+
+[[key]]
+key = "app.filemanager.mht"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/mht"
+
+[[key]]
+key = "app.filemanager.odp"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/odp"
+
+[[key]]
+key = "app.filemanager.ods"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ods"
+
+[[key]]
+key = "app.filemanager.odt"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/odt"
+
+[[key]]
+key = "app.filemanager.pages"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/pages"
+
+[[key]]
+key = "app.filemanager.pdf"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/pdf"
+
+[[key]]
+key = "app.filemanager.pot"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/pot"
+
+[[key]]
+key = "app.filemanager.potx"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/potx"
+
+[[key]]
+key = "app.filemanager.ppt"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/ppt"
+
+[[key]]
+key = "app.filemanager.pptm"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/pptm"
+
+[[key]]
+key = "app.filemanager.pptx"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/pptx"
+
+[[key]]
+key = "app.filemanager.rar"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/rar"
+
+[[key]]
+key = "app.filemanager.search_bar_left_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/search_bar_left_icon"
+
+[[key]]
+key = "app.filemanager.search_bar_shadow"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/search_bar_shadow"
+
+[[key]]
+key = "app.filemanager.search_field"
+type = "ninepatch"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/search_field"
+
+[[key]]
+key = "app.filemanager.sevenz"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sevenz"
+
+[[key]]
+key = "app.filemanager.sort_menu_creat_time_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sort_menu_creat_time_icon"
+
+[[key]]
+key = "app.filemanager.sort_menu_list_selected"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sort_menu_list_selected"
+
+[[key]]
+key = "app.filemanager.sort_menu_name_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sort_menu_name_icon"
+
+[[key]]
+key = "app.filemanager.sort_menu_size_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sort_menu_size_icon"
+
+[[key]]
+key = "app.filemanager.sort_menu_type_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sort_menu_type_icon"
+
+[[key]]
+key = "app.filemanager.sorting_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/sorting_icon"
+
+[[key]]
+key = "app.filemanager.standard_icon_cancel"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/standard_icon_cancel"
+
+[[key]]
+key = "app.filemanager.standard_icon_edit"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/standard_icon_edit"
+
+[[key]]
+key = "app.filemanager.tablet_emptyview_trash"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/tablet_emptyview_trash"
+
+[[key]]
+key = "app.filemanager.txt"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/txt"
+
+[[key]]
+key = "app.filemanager.video"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/video"
+
+[[key]]
+key = "app.filemanager.xls"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/xls"
+
+[[key]]
+key = "app.filemanager.xlsx"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/xlsx"
+
+[[key]]
+key = "app.filemanager.xlt"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/xlt"
+
+[[key]]
+key = "app.filemanager.xltx"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/xltx"
+
+[[key]]
+key = "app.filemanager.zip"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/zip"
+
+[[key]]
+key = "app.filemanager.storage"
+type = "color"
+default = "#66000000"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.section"
+type = "color"
+default = "#FFF5F5F5"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.label"
+type = "color"
+default = "#CC000000"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_0"
+type = "color"
+default = "#FFA4A4A4"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_1"
+type = "color"
+default = "#FF76BE45"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_2"
+type = "color"
+default = "#FFFF9F2B"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_3"
+type = "color"
+default = "#FFF15244"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_4"
+type = "color"
+default = "#FF4399FB"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_5"
+type = "color"
+default = "#FF986BDC"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_6"
+type = "color"
+default = "#FFDF68A7"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.mark_7"
+type = "color"
+default = "#FF41B7C7"
+required = true
+owner = "org.smartiscan.filemanager"
+note = "File manager palette"
+
+[[key]]
+key = "app.filemanager.selected"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/selected"
+
+[[key]]
+key = "app.filemanager.check_box_off"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/check_box_off"
+
+[[key]]
+key = "app.filemanager.crumb_left"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/crumb_left"
+
+[[key]]
+key = "app.filemanager.standard_icon_hignlight_multi_select"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/standard_icon_hignlight_multi_select"
+
+[[key]]
+key = "app.filemanager.title_drop_icon"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/title_drop_icon"
