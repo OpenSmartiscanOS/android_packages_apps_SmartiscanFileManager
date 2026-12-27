@@ -1449,6 +1449,15 @@ class MainActivity : Activity() {
             opening = false
             when {
                 dest != null -> go(Page(FOLDER, dest, f, f.name))
+                f.kind() == 4 && !picking -> load({ store.grant(f) }) { uri ->
+                    val view = Intent(Intent.ACTION_VIEW).setPackage("org.smartiscan.video")
+                        .setDataAndType(uri, f.mime).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                    if (runCatching { startActivity(view) }.isFailure) {
+                        epoch++
+                        handler.removeCallbacks(refresh)
+                        preview = Preview(this, root, f) { back() }.also { it.show() }
+                    }
+                }
                 f.ext == "pdf" ||
                     f.ext in code ||
                     f.mime.startsWith("text/") ||
