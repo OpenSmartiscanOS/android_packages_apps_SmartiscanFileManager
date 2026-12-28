@@ -839,6 +839,20 @@ qualifiers = "w1296"
 state = "pressed"
 
 [[pack.res]]
+key = "app.filemanager.standard_icon_sort"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_sort.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.standard_icon_sort"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/standard_icon_sort_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
 key = "app.filemanager.standard_icon_cancel"
 apk = "FileManagerSmartisan.apk"
 path = "res/drawable-xxhdpi-v4/standard_icon_cancel.png"
@@ -1007,3 +1021,24 @@ apk = "FileManagerSmartisan.apk"
 path = "res/drawable-xxhdpi-v4/title_drop_icon.png"
 qualifiers = "w1296"
 state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.red_check_box"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/red_check_box.png"
+qualifiers = "w1296"
+state = "normal"
+
+[[pack.res]]
+key = "app.filemanager.red_check_box"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/red_check_box_pressed.png"
+qualifiers = "w1296"
+state = "pressed"
+
+[[pack.res]]
+key = "app.filemanager.red_check_box"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/red_check_box_disabled.png"
+qualifiers = "w1296"
+state = "disabled"

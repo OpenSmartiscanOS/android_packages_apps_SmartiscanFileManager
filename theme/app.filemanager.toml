@@ -809,6 +809,15 @@ owner = "org.smartiscan.filemanager"
 note = "A11 FileManagerSmartisan drawable/sorting_icon"
 
 [[key]]
+key = "app.filemanager.standard_icon_sort"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/standard_icon_sort"
+
+[[key]]
 key = "app.filemanager.standard_icon_cancel"
 type = "bitmap"
 scale = "width"
@@ -1030,3 +1039,12 @@ states = ["normal"]
 required = false
 owner = "org.smartiscan.filemanager"
 note = "A11 FileManagerSmartisan drawable/title_drop_icon"
+
+[[key]]
+key = "app.filemanager.red_check_box"
+type = "bitmap"
+scale = "width"
+states = ["normal", "pressed", "disabled"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 FileManagerSmartisan drawable/red_check_box"

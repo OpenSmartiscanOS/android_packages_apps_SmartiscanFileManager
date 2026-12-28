@@ -169,6 +169,10 @@ internal class Preview(
                                 }
                             },
                         )
+                    var startX = 0f
+                    var startY = 0f
+                    var paging = false
+                    var velocity = 0f
                     val drag =
                         GestureDetector(
                             ctx,
@@ -202,15 +206,30 @@ internal class Preview(
                                     vx: Float,
                                     vy: Float,
                                 ): Boolean {
-                                    if (doc && image.scaleX == 1f && abs(vx) > abs(vy))
-                                        displayPage(page + if (vx < 0) 1 else -1)
+                                    if (abs(vx) > abs(vy)) velocity = vx
                                     return true
                                 }
                             },
                         )
                     box.setOnTouchListener { _, event ->
+                        when (event.actionMasked) {
+                            MotionEvent.ACTION_DOWN -> {
+                                startX = event.x
+                                startY = event.y
+                                paging = doc && image.scaleX == 1f
+                                velocity = 0f
+                            }
+                            MotionEvent.ACTION_POINTER_DOWN, MotionEvent.ACTION_CANCEL -> paging = false
+                        }
                         pinch.onTouchEvent(event)
                         if (!pinch.isInProgress) drag.onTouchEvent(event)
+                        if (event.actionMasked == MotionEvent.ACTION_UP && paging && image.scaleX == 1f) {
+                            val delta = pageDelta(
+                                event.x - startX, event.y - startY, velocity, box.width,
+                                org.smartiscan.ui.Design.scale(ctx),
+                            )
+                            if (delta != 0) displayPage(page + delta)
+                        }
                         true
                     }
                     counter.setOnClickListener { displayPage((page + 1) % pages) }

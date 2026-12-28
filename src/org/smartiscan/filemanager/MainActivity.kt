@@ -49,6 +49,7 @@ private const val BIN = -3
 private const val SEARCH = -4
 private const val SETTINGS = -5
 private const val APPS = -6
+private const val MAX_GRANTS = 128
 
 private data class Page(
     val kind: Int = HOME,
@@ -326,17 +327,27 @@ class MainActivity : Activity() {
         }
         when (page.kind) {
             HOME -> home()
-            SETTINGS ->
-                root.cell(
-                    ListItemSwitch(this).apply {
-                        setTitle("推荐内容")
-                        val prefs = getSharedPreferences("local", 0)
-                        setChecked(prefs.getBoolean("recommend", true))
-                        setOnCheckedChangeListener { _, enabled ->
-                            prefs.edit().putBoolean("recommend", enabled).apply()
+            SETTINGS -> {
+                val items = column().apply {
+                    clipToPadding = false
+                    setPadding(p(30), p(35), p(30), p(35))
+                    cell(
+                        ListItemSwitch(this@MainActivity).apply {
+                            groupPosition = ListItem.GroupPosition.SINGLE
+                            setTitle("推荐内容")
+                            val prefs = getSharedPreferences("local", 0)
+                            setChecked(prefs.getBoolean("recommend", true))
+                            setOnCheckedChangeListener { _, enabled ->
+                                prefs.edit().putBoolean("recommend", enabled).apply()
+                            }
                         }
-                    }
-                )
+                    )
+                }
+                root.cell(ScrollView(this).apply {
+                    overScrollMode = View.OVER_SCROLL_ALWAYS
+                    addView(items)
+                }, FILL, 0, 1f)
+            }
             APPS -> apps()
             SEARCH -> search()
             else -> {
@@ -355,13 +366,17 @@ class MainActivity : Activity() {
                 }
                 if (page.archive != null && !editing) {
                     bar.addRightView(
-                        label("全部解压", 38f, 0xff397bfe.toInt(), Gravity.CENTER).apply {
+                        // FileBrowserFragment uses the highlight button. TitleBar includes
+                        // its edge inset in the button background, unlike an icon or label.
+                        SmallButton(this).apply {
+                            buttonStyle = SmallButton.Style.HIGHLIGHT
+                            // Leave room for four glyphs even when the theme has wider insets.
+                            setPadding(p(30), paddingTop, p(30), paddingBottom)
+                            text = "全部解压"
                             layoutParams = RelativeLayout.LayoutParams(p(218), p(120))
                             setOnClickListener { extract() }
                         }
                     )
-                    (bar.getRightView(0)?.layoutParams as? RelativeLayout.LayoutParams)
-                        ?.rightMargin = 0
                 } else
                     bar.addRightView(
                         image(
@@ -384,12 +399,17 @@ class MainActivity : Activity() {
                         searchBar(root, true)
                         null
                     }
-                if (page.kind != BIN)
-                    root.cell(
+                if (page.kind != BIN) {
+                    val heading = FrameLayout(this)
+                    heading.addView(
                         section(listOf("按文件名称排序", "按修改时间排序", "按文件大小排序", "按文件类型排序")[order]),
-                        FILL,
-                        75,
+                        FILL, FILL,
                     )
+                    heading.addView(image("search_bar_shadow").apply {
+                        scaleType = ImageView.ScaleType.FIT_XY
+                    }, FILL, p(38))
+                    root.cell(heading, FILL, 75)
+                }
                 val box = FrameLayout(this)
                 root.cell(box, FILL, 0, 1f)
                 if (editing) toolbar() else if (pending != null) pasteBar()
@@ -671,13 +691,14 @@ class MainActivity : Activity() {
             }
         val field =
             line().apply {
-                background = shape(0xfff5f5f5.toInt(), 38)
+                background = icon("search_field") ?: shape(0xfff5f5f5.toInt(), 38)
                 setPadding(p(15), 0, 0, 0)
-                cell(image("search_bar_left_icon"), 60, 60)
+                cell(image("search_bar_left_icon").apply { scaleType = ImageView.ScaleType.FIT_XY }, 60, 75)
+                cell(View(this@MainActivity), 15, 1)
                 cell(
-                    label("搜索文件或文件夹", 38f, 0xffcccccc.toInt()).apply { setPadding(p(15), 0, 0, 0) },
+                    label("搜索文件或文件夹", 37.5f, 0xffcccccc.toInt()),
                     0,
-                    FILL,
+                    52,
                     1f,
                 )
                 setOnClickListener { go(Page(SEARCH, page.dir, page.archive, "搜索")) }
@@ -687,6 +708,7 @@ class MainActivity : Activity() {
             strip.cell(View(this), 15, 1)
             strip.cell(
                 image("sorting_icon", "排序").apply {
+                    icon("standard_icon_sort")?.let { setImageDrawable(it) }
                     setOnClickListener { v ->
                         popup(
                             v,
@@ -804,6 +826,13 @@ class MainActivity : Activity() {
                     divider = null
                     dividerHeight = 0
                 }
+        if (list is ListView && page.kind != SEARCH) {
+            icon("listview_bottom_shadow")?.let { shadow ->
+                val footer = FrameLayout(this)
+                footer.addView(View(this).apply { background = shadow }, FILL, p(8))
+                list.addFooterView(footer, null, false)
+            }
+        }
         val gen = epoch
         val adapter =
             object : BaseAdapter() {
@@ -826,6 +855,9 @@ class MainActivity : Activity() {
                                 if (file in selected) "checkbox_checked" else "check_box_off"
                             } else r.icon
                         )
+                    if (editing && file in selected) {
+                        icon("red_check_box")?.let { picture.setImageDrawable(it) }
+                    }
                     if (!editing && picture.drawable == null)
                         picture.setImageDrawable(
                             icon("document_default") ?: getDrawable(R.drawable.folder)
@@ -880,12 +912,12 @@ class MainActivity : Activity() {
                     val align = if (grid) Gravity.CENTER else Gravity.CENTER_VERTICAL
                     texts.cell(
                         label(r.name, if (grid) 34f else if (r.folder) 45f else 40f, DARK, align),
-                        FILL,
+                        if (grid) FILL else WRAP,
                         if (r.folder) 64 else 54,
                     )
                     if (!r.folder || grid) {
                         texts.cell(View(this@MainActivity), FILL, 5)
-                        texts.cell(label(r.size, 34f, GREY, align), FILL, 46)
+                        texts.cell(label(r.size, 34f, GREY, align), if (grid) FILL else WRAP, 46)
                     }
                     if (grid) row.cell(texts, FILL, 120) else row.cell(texts, 0, FILL, 1f)
                     r.tag?.let { mark ->
@@ -937,8 +969,8 @@ class MainActivity : Activity() {
                                             )
                                     )
                                         selected.clear()
-                                    if (selected.size < 1024) selected.add(file)
-                                    else tip("一次最多选择 1024 项")
+                                    if (selected.size < selectionLimit()) selected.add(file)
+                                    else tip("一次最多选择 ${selectionLimit()} 项")
                                 }
                                 updateSelectionIcon()
                                 notifyDataSetChanged()
@@ -1041,16 +1073,14 @@ class MainActivity : Activity() {
 
     private fun selectionTitle() = "已选择项 ( " + selected.size + " / " + rows.size + " )"
 
+    private fun selectionLimit() = when {
+        !picking -> 1024
+        intent.getBooleanExtra(Intent.EXTRA_ALLOW_MULTIPLE, false) -> MAX_GRANTS
+        else -> 1
+    }
+
     private fun selectable() =
-        rows
-            .asSequence()
-            .filter { !picking || !it.folder }
-            .take(
-                if (picking && !intent.getBooleanExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)) 1
-                else 1024
-            )
-            .map { it.f }
-            .toList()
+        rows.asSequence().filter { !picking || !it.folder }.take(selectionLimit()).map { it.f }.toList()
 
     private fun updateSelectionIcon() {
         val all = selected.isNotEmpty() && selected.size == selectable().size
@@ -1067,9 +1097,10 @@ class MainActivity : Activity() {
 
     private fun selectionBar(): TextView {
         val line = line().apply { setBackgroundColor(Color.WHITE) }
+        line.cell(View(this), 30, 1)
         line.cell(
             image(
-                    if (selected.isNotEmpty() && selected.size == rows.size) "checkbox_checked_all"
+                    if (selected.isNotEmpty() && selected.size == selectable().size) "checkbox_checked_all"
                     else "checkbox_unchecked_all",
                     "全选",
                 )
@@ -1079,19 +1110,22 @@ class MainActivity : Activity() {
                         val available = selectable()
                         if (selected.size == available.size) selected.clear()
                         else {
+                            selected.clear()
                             selected.addAll(available)
-                            if (rows.size > 1024) tip("一次最多选择 1024 项")
+                            if (rows.count { !picking || !it.folder } > selectionLimit())
+                                tip("一次最多选择 ${selectionLimit()} 项")
                         }
                         render()
                     }
                 },
-            148,
-            FILL,
+            90,
+            90,
         )
+        line.cell(View(this), 28, 1)
         line.cell(divider(), 2, 47)
         line.cell(View(this), 30, 1)
         val info = label(selectionTitle(), 38f, GREY).apply { tag = "count" }
-        line.cell(info)
+        line.cell(info, WRAP)
         root.cell(line, FILL, 120)
         return info
     }
@@ -1391,13 +1425,9 @@ class MainActivity : Activity() {
     }
 
     private fun give(files: List<File>, share: Boolean = false) {
-        if (
-            files.size > 128 ||
-                (!share &&
-                    files.size > 1 &&
-                    !intent.getBooleanExtra(Intent.EXTRA_ALLOW_MULTIPLE, false))
-        ) {
-            tip("请选择单个文件")
+        val limit = if (share) MAX_GRANTS else selectionLimit()
+        if (files.size !in 1..limit) {
+            tip(if (limit == 1) "请选择单个文件" else "一次最多选择 $limit 项")
             return
         }
         load({
@@ -1429,6 +1459,12 @@ class MainActivity : Activity() {
         }
     }
 
+    private fun showPreview(file: File) {
+        epoch++
+        handler.removeCallbacks(refresh)
+        preview = Preview(this, root, file) { back() }.also { it.show() }
+    }
+
     private fun open(f: File) {
         if (f.ext in archives && page.archive != null) {
             tip("不支持嵌套打开压缩包")
@@ -1449,23 +1485,27 @@ class MainActivity : Activity() {
             opening = false
             when {
                 dest != null -> go(Page(FOLDER, dest, f, f.name))
-                f.kind() == 4 && !picking -> load({ store.grant(f) }) { uri ->
-                    val view = Intent(Intent.ACTION_VIEW).setPackage("org.smartiscan.video")
-                        .setDataAndType(uri, f.mime).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-                    if (runCatching { startActivity(view) }.isFailure) {
-                        epoch++
-                        handler.removeCallbacks(refresh)
-                        preview = Preview(this, root, f) { back() }.also { it.show() }
+                f.kind() in 3..4 && !picking -> {
+                    val player = if (f.kind() == 4) "org.smartiscan.video" else "org.smartiscan.music"
+                    opening = true
+                    load({ store.grant(f) }) { uri ->
+                        opening = false
+                        val view = Intent(Intent.ACTION_VIEW)
+                            .setPackage(player)
+                            .setDataAndType(uri, f.mime)
+                            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                        try {
+                            startActivity(view)
+                            if (intent.action == Intent.ACTION_VIEW && page.archive == null) finish()
+                        } catch (_: ActivityNotFoundException) {
+                            showPreview(f)
+                        } catch (_: SecurityException) {
+                            showPreview(f)
+                        }
                     }
                 }
-                f.ext == "pdf" ||
-                    f.ext in code ||
-                    f.mime.startsWith("text/") ||
-                    f.kind() in 2..4 -> {
-                    epoch++
-                    handler.removeCallbacks(refresh)
-                    preview = Preview(this, root, f) { back() }.also { it.show() }
-                }
+                f.ext == "pdf" || f.ext in code || f.mime.startsWith("text/") ||
+                    f.kind() in 2..4 -> showPreview(f)
                 else ->
                     load({ store.grant(f) }) { uri ->
                         val i =

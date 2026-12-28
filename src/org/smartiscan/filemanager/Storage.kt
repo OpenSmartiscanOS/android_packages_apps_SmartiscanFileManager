@@ -355,8 +355,7 @@ internal class Store private constructor(private val app: Context) :
         writableDatabase.delete("bin", "id=?", arrayOf(f.name))
     }
 
-    fun cleanup() {
-        val now = System.currentTimeMillis()
+    fun cleanup(now: Long = System.currentTimeMillis()) {
         readableDatabase
             .rawQuery("SELECT id FROM bin WHERE deleted<?", arrayOf((now - 30 * DAY).toString()))
             .use { c -> while (c.moveToNext()) discard(trash.child(c.getString(0))) }
