@@ -1485,6 +1485,25 @@ class MainActivity : Activity() {
             opening = false
             when {
                 dest != null -> go(Page(FOLDER, dest, f, f.name))
+                // Let Android honor the preferred image viewer or offer the resolver.
+                // Incoming VIEWs and extracted archive entries stay in the local preview.
+                f.kind() == 2 && !picking && intent.action != Intent.ACTION_VIEW &&
+                    page.archive == null -> {
+                    opening = true
+                    load({ store.grant(f) }) { uri ->
+                        opening = false
+                        val view = Intent(Intent.ACTION_VIEW)
+                            .setDataAndType(uri, f.mime)
+                            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                        try {
+                            startActivity(view)
+                        } catch (_: ActivityNotFoundException) {
+                            showPreview(f)
+                        } catch (_: SecurityException) {
+                            showPreview(f)
+                        }
+                    }
+                }
                 f.kind() in 3..4 && !picking -> {
                     val player = if (f.kind() == 4) "org.smartiscan.video" else "org.smartiscan.music"
                     opening = true
@@ -1543,7 +1562,9 @@ class MainActivity : Activity() {
         if (
             uri == null ||
                 uri.scheme != "content" ||
-                uri.authority == "org.smartiscan.filemanager.files" ||
+                (uri.authority == "org.smartiscan.filemanager.files" &&
+                    (initialCaller.uid != android.os.Process.myUid() ||
+                        intent.type?.startsWith("image/") != true)) ||
                 intent.flags and Intent.FLAG_GRANT_READ_URI_PERMISSION == 0
         ) {
             tip("无法读取文件")
@@ -1553,6 +1574,10 @@ class MainActivity : Activity() {
         val mime = intent.type.orEmpty()
         load({
             allowed = Environment.isExternalStorageManager()
+            // The user selected our own viewer. Resolve only a live grant from this app.
+            if (uri.authority == "org.smartiscan.filemanager.files") {
+                return@load store.resolve(uri).also { require(it.kind() == 2) }
+            }
             val suffix =
                 when (mime) {
                     "application/x-7z-compressed" -> "7z"
