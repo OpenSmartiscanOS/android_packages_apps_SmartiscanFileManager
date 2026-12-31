@@ -106,9 +106,9 @@ internal fun LinearLayout.cell(
 }
 
 internal fun Context.section(title: String) =
-    label(title, 33.75f, 0xffababab.toInt()).apply {
+    label(title, 33.75f, 0x4c000000).apply {
         setPadding(p(30), 0, 0, 0)
-        paint.isFakeBoldText = true
+        typeface = Fonts.typeface(context, Fonts.WEIGHT_BOLD)
         setBackgroundColor(color("section", 0xfff5f5f5.toInt()))
         minHeight = p(75)
     }

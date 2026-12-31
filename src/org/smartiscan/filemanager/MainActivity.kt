@@ -301,7 +301,7 @@ class MainActivity : Activity() {
         }
         val bar = TitleBar(this)
         bar.setTitle(page.title)
-        bar.getTitleView()?.gravity = Gravity.CENTER
+        if (page.archive == null) bar.getTitleView()?.gravity = Gravity.CENTER
         if (page.kind == FOLDER && history.size > 1 && page.archive == null) {
             val crumb = icon("crumb_left")
             val arrow = if (editing) null else icon("title_drop_icon")
@@ -572,12 +572,16 @@ class MainActivity : Activity() {
                     34f,
                     color("storage", 0x66000000),
                     Gravity.END or Gravity.CENTER_VERTICAL,
-                ),
+                ).apply {
+                    // SimpleOneRowLayout centers the arrow with the text's compound drawable.
+                    val arrow = icon("item_arrow")
+                    if (arrow == null) setPadding(0, 0, p(72), 0)
+                    else setCompoundDrawablesRelativeWithIntrinsicBounds(null, null, arrow, null)
+                },
                 0,
                 91,
                 1f,
             )
-            row.cell(image("item_arrow"), 72, FILL)
             cell(divider(), FILL, 2)
             setOnClickListener { click() }
             setOnLongClickListener {
@@ -696,7 +700,7 @@ class MainActivity : Activity() {
                 cell(image("search_bar_left_icon").apply { scaleType = ImageView.ScaleType.FIT_XY }, 60, 75)
                 cell(View(this@MainActivity), 15, 1)
                 cell(
-                    label("搜索文件或文件夹", 37.5f, 0xffcccccc.toInt()),
+                    label("搜索文件或文件夹", 37.5f, 0x26000000),
                     0,
                     52,
                     1f,
@@ -867,7 +871,9 @@ class MainActivity : Activity() {
                             if (file in selected) android.R.drawable.checkbox_on_background
                             else android.R.drawable.checkbox_off_background
                         )
-                    if (!editing && file.kind() == 2 && !r.folder && page.kind != BIN) {
+                    val photo = !editing && file.kind() == 2 && !r.folder && page.kind != BIN
+                    val photoFrame = if (photo && !grid) icon("thumbnail_frame") else null
+                    if (photo) {
                         picture.addOnAttachStateChangeListener(
                             object : View.OnAttachStateChangeListener {
                                 override fun onViewDetachedFromWindow(v: View) = Unit
@@ -883,8 +889,16 @@ class MainActivity : Activity() {
                                                     .getOrNull()
                                             if (bmp != null)
                                                 handler.post {
-                                                    if (epoch == gen && picture.isAttachedToWindow)
+                                                    if (epoch == gen && picture.isAttachedToWindow) {
                                                         picture.setImageBitmap(bmp)
+                                                        // Draw the frame only around a decoded image. A
+                                                        // damaged image keeps its file-type thumbnail.
+                                                        if (photoFrame != null) {
+                                                            picture.setPadding(p(4), p(4), p(4), p(4))
+                                                            picture.cropToPadding = true
+                                                            picture.foreground = photoFrame
+                                                        }
+                                                    }
                                                 }
                                         }
                                 }
@@ -896,6 +910,7 @@ class MainActivity : Activity() {
                         val frame = FrameLayout(this@MainActivity)
                         val side =
                             if (editing) p(108)
+                            else if (photoFrame != null) p(108)
                             else if (r.icon == "png" || file.kind() == 2) p(100) else p(108)
                         if (!editing && !r.folder)
                             picture.scaleType =

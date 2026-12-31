@@ -1048,3 +1048,12 @@ states = ["normal", "pressed", "disabled"]
 required = false
 owner = "org.smartiscan.filemanager"
 note = "A11 FileManagerSmartisan drawable/red_check_box"
+
+[[key]]
+key = "app.filemanager.thumbnail_frame"
+type = "bitmap"
+scale = "width"
+states = ["normal"]
+required = false
+owner = "org.smartiscan.filemanager"
+note = "A11 AsyncImageLoader phone image thumbnail foreground (drawable/picture)"

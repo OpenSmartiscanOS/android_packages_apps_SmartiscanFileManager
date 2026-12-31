@@ -1042,3 +1042,10 @@ apk = "FileManagerSmartisan.apk"
 path = "res/drawable-xxhdpi-v4/red_check_box_disabled.png"
 qualifiers = "w1296"
 state = "disabled"
+
+[[pack.res]]
+key = "app.filemanager.thumbnail_frame"
+apk = "FileManagerSmartisan.apk"
+path = "res/drawable-xxhdpi-v4/picture.png"
+qualifiers = "w1296"
+state = "normal"
