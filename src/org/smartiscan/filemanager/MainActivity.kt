@@ -1,6 +1,7 @@
 package org.smartiscan.filemanager
 
 import android.app.Activity
+import android.app.ActivityOptions
 import android.app.job.*
 import android.content.*
 import android.content.pm.PackageManager
@@ -49,7 +50,6 @@ private const val BIN = -3
 private const val SEARCH = -4
 private const val SETTINGS = -5
 private const val APPS = -6
-private const val MAX_GRANTS = 128
 
 private data class Page(
     val kind: Int = HOME,
@@ -994,7 +994,7 @@ class MainActivity : Activity() {
                             page.kind == BIN -> binMenu(listOf(file))
                             r.folder -> go(Page(FOLDER, file, page.archive, r.name))
                             picking -> give(listOf(file))
-                            else -> open(file)
+                            else -> open(file, data)
                         }
                     }
                     row.setOnLongClickListener { v ->
@@ -1480,7 +1480,7 @@ class MainActivity : Activity() {
         preview = Preview(this, root, file) { back() }.also { it.show() }
     }
 
-    private fun open(f: File) {
+    private fun open(f: File, displayed: List<Row> = emptyList()) {
         if (f.ext in archives && page.archive != null) {
             tip("不支持嵌套打开压缩包")
             return
@@ -1500,25 +1500,10 @@ class MainActivity : Activity() {
             opening = false
             when {
                 dest != null -> go(Page(FOLDER, dest, f, f.name))
-                // Let Android honor the preferred image viewer or offer the resolver.
+                // Only ordinary browser taps can add the current list to a VIEW request.
                 // Incoming VIEWs and extracted archive entries stay in the local preview.
                 f.kind() == 2 && !picking && intent.action != Intent.ACTION_VIEW &&
-                    page.archive == null -> {
-                    opening = true
-                    load({ store.grant(f) }) { uri ->
-                        opening = false
-                        val view = Intent(Intent.ACTION_VIEW)
-                            .setDataAndType(uri, f.mime)
-                            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-                        try {
-                            startActivity(view)
-                        } catch (_: ActivityNotFoundException) {
-                            showPreview(f)
-                        } catch (_: SecurityException) {
-                            showPreview(f)
-                        }
-                    }
-                }
+                    page.archive == null -> openImage(f, displayed)
                 f.kind() in 3..4 && !picking -> {
                     val player = if (f.kind() == 4) "org.smartiscan.video" else "org.smartiscan.music"
                     opening = true
@@ -1549,6 +1534,70 @@ class MainActivity : Activity() {
                         if (f.ext == "apk") i.setPackage("org.smartiscan.packageinstaller")
                         launch(i)
                     }
+            }
+        }
+    }
+
+    private fun openImage(file: File, displayed: List<Row>) {
+        opening = true
+        load({
+            val uri = store.grant(file)
+            val single = Intent(Intent.ACTION_VIEW)
+                .setDataAndType(uri, file.mime)
+                .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            val multi = try {
+                val target = preferredImageGallery(this, single)
+                if (target == null) null
+                else {
+                    val ordered = displayed.asSequence()
+                        .filter { !it.folder && it.f.mime.startsWith("image/") }
+                        .map { it.f }
+                        .toList()
+                    val window = imageViewWindow(ordered, file, MAX_GRANTS) { nearby ->
+                        try {
+                            store.readable(nearby).let { it.isFile && it.canRead() }
+                        } catch (_: IOException) {
+                            false
+                        } catch (_: SecurityException) {
+                            false
+                        } catch (_: IllegalArgumentException) {
+                            false
+                        }
+                    }
+                    val images = window.map { if (it == file) uri else store.grant(it) }
+                    imageListIntent(single, target, images)?.takeIf {
+                        preferredImageGallery(this, single) == target
+                    }
+                }
+            } catch (_: IOException) {
+                null
+            } catch (_: SecurityException) {
+                null
+            } catch (_: IllegalArgumentException) {
+                null
+            } catch (_: android.database.sqlite.SQLiteException) {
+                null
+            }
+            single to multi
+        }) { (single, multi) ->
+            opening = false
+            if (multi != null) {
+                val options = ActivityOptions.makeBasic().setShareIdentityEnabled(true).toBundle()
+                try {
+                    startActivity(multi, options)
+                    return@load
+                } catch (_: ActivityNotFoundException) {
+                    // The vetted target disappeared. Re-run ordinary Android resolution.
+                } catch (_: SecurityException) {
+                    // The single-image intent never contains the neighbour URI grants.
+                }
+            }
+            try {
+                startActivity(single)
+            } catch (_: ActivityNotFoundException) {
+                showPreview(file)
+            } catch (_: SecurityException) {
+                showPreview(file)
             }
         }
     }
