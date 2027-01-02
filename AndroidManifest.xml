@@ -9,7 +9,7 @@
         <intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent>
         <intent><action android:name="android.intent.action.VIEW" /><data android:mimeType="*/*" /></intent>
     </queries>
-    <application android:allowBackup="false" android:label="文件管理" android:theme="@style/FileTheme" android:icon="@drawable/folder">
+    <application android:allowBackup="false" android:label="文件管理器" android:theme="@style/FileTheme" android:icon="@drawable/folder">
         <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
